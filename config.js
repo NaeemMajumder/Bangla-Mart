@@ -8,8 +8,8 @@ const CONFIG = {
   // ── BRAND ────────────────────────────────────────────────
   brandName:    "Bangla Mart",
   tagline:      "The Heart of Bangladeshi Shopping",
-  logo:         "", // logo image path দিন, খালি রাখলে brand name দেখাবে
-  favicon:      "", // favicon path (optional)
+  logo:         "assets/images/logo.webp", // logo image path দিন, খালি রাখলে brand name দেখাবে
+  favicon:      "assets/images/logo.webp", // favicon path (optional)
 
   // ── HERO ─────────────────────────────────────────────────
 heroHeading:  "Elevate Your Everyday Style.",
